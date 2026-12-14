@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stelladock": {
+      "type": "http",
+      "url": "https://app.stelladock.com/api/mcp/full"
+    }
+  }
+}
