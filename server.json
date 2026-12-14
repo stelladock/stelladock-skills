@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.stelladock/stelladock",
+  "title": "StellaDock",
+  "description": "Centro de operaciones para agentes de IA y equipos / Operations hub for AI agents and teams",
+  "websiteUrl": "https://stelladock.com",
+  "version": "0.6.0-rc.4",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.stelladock.com/api/mcp/full"
+    }
+  ]
+}
