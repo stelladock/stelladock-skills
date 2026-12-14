@@ -1,0 +1,18 @@
+{
+  "name": "stelladock",
+  "owner": {
+    "name": "StellaDock",
+    "url": "https://stelladock.com"
+  },
+  "metadata": {
+    "description": "Official StellaDock plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "stelladock",
+      "source": "./",
+      "description": "StellaDock MCP connector and skills.",
+      "category": "productivity"
+    }
+  ]
+}
