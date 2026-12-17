@@ -1,9 +1,31 @@
-# StellaDock · MCP connector & skills
+<h1 align="center">
+  <img src=".github/readme/icon.png" width="72" height="72" alt=""><br>
+  StellaDock · MCP connector &amp; skills
+</h1>
 
+<p align="center">
+  <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-2A2A2E?style=flat-square&labelColor=0F0F10"></a>
+  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=com.stelladock"><img alt="MCP Registry: com.stelladock/stelladock" src="https://img.shields.io/badge/MCP_Registry-com.stelladock%2Fstelladock-2A2A2E?style=flat-square&labelColor=0F0F10"></a>
+  <img alt="auth: OAuth 2.1 · no API keys" src="https://img.shields.io/badge/auth-OAuth_2.1_%C2%B7_no_API_keys-2A2A2E?style=flat-square&labelColor=0F0F10">
+  <a href="#skills"><img alt="skills: 11" src="https://img.shields.io/badge/skills-11-DCF43C?style=flat-square&labelColor=0F0F10"></a>
+  <a href="#skills"><img alt="Claude Code: plugin" src="https://img.shields.io/badge/Claude_Code-plugin-FF8A5B?style=flat-square&labelColor=0F0F10"></a>
+</p>
+
+<p align="center"><b>Your AI does the work. You approve it.<br>Tu IA hace el trabajo. Tú lo apruebas.</b></p>
+
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-skills-oscuro.webp">
-  <img src=".github/readme/hero-skills-claro.webp" alt="StellaDock: your AI assistant asks '¿Qué tengo pendiente hoy?' and StellaDock answers with the tasks waiting for review, next to the app's Today screen">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/demo-oscuro.gif">
+  <img src=".github/readme/demo-claro.gif" width="900" alt="Animated demo with fictitious data: the user asks their AI what is pending today, StellaDock answers with the items waiting for review, then the AI moves the Cocina Doña Lupe deal to Negotiation and the pipeline board updates">
 </picture>
+<br><sub>Demo with fictitious data · Demo con datos ficticios</sub>
+</p>
+
+<p align="center">
+  <a href="https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=StellaDock&connectorUrl=https%3A%2F%2Fapp.stelladock.com%2Fapi%2Fmcp%2Ffull"><img alt="Add to Claude" src="https://img.shields.io/badge/Add_to_Claude-one_click-DCF43C?style=for-the-badge&labelColor=0F0F10"></a>
+  <a href="#skills"><img alt="Install the skills" src="https://img.shields.io/badge/npx_skills_add-stelladock%2Fstelladock--skills-2A2A2E?style=for-the-badge&labelColor=0F0F10"></a>
+</p>
+
 
 **StellaDock** is the operations hub where your AI agents and your team live and work together: leads, deals, tasks, contracts with built-in e-signature and client onboarding, in one place. From first lead to signed contract, without chasing anyone: your AI prepares the work and you approve it.
 
@@ -84,6 +106,11 @@ You need a StellaDock account: https://app.stelladock.com/registro (open beta, f
 
 ## Skills
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-skills-oscuro.webp">
+  <img src=".github/readme/hero-skills-claro.webp" alt="A skill run: the AI asks StellaDock '¿Qué tengo pendiente hoy?', calls list_tasks and answers with the items waiting for review">
+</picture>
+
 | Skill | EN | ES |
 |---|---|---|
 | [`cierre-de-mes`](skills/cierre-de-mes/SKILL.md) | Month close | Cierre de mes |
@@ -114,6 +141,11 @@ Claude Code plugin (MCP connector + skills):
 ```
 
 ## Security · Seguridad
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/bandeja-oscuro.webp">
+  <img src=".github/readme/bandeja-claro.webp" alt="Approvals screen: work proposed by the team and by AI agents waits for a person to approve or reject it">
+</picture>
 
 - Every workspace is isolated at the database level and every connection has its own permissions (read-only connections available).
 - Everything your AI does is logged with the connection's name. New workspaces start in *proposal mode*: the AI prepares and a person approves.
