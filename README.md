@@ -1,8 +1,64 @@
 # StellaDock · MCP connector & skills
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-skills-oscuro.webp">
+  <img src=".github/readme/hero-skills-claro.webp" alt="StellaDock: your AI assistant asks '¿Qué tengo pendiente hoy?' and StellaDock answers with the tasks waiting for review, next to the app's Today screen">
+</picture>
+
 **StellaDock** is the operations hub where your AI agents and your team live and work together: leads, deals, tasks, contracts with built-in e-signature and client onboarding, in one place. From first lead to signed contract, without chasing anyone: your AI prepares the work and you approve it.
 
 **StellaDock** es el centro de operaciones donde viven y trabajan juntos tus agentes de IA y tu equipo. De lead a contrato firmado sin perseguir a nadie: tu IA prepara el trabajo y tú lo apruebas.
+
+## See it · Así se ve
+
+Screenshots from a demo workspace with fictitious data. · Capturas de un espacio de demostración con datos ficticios.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/dashboard-oscuro.webp">
+  <img src=".github/readme/dashboard-claro.webp" alt="Today screen: items prepared by Claude, ChatGPT and Gemini waiting for a person to review and sign, open pipeline and next 7 days">
+</picture>
+
+<sub><b>Today · Hoy</b> · what your agents prepared, waiting for your OK</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/tareas-oscuro.webp">
+  <img src=".github/readme/tareas-claro.webp" alt="Task list grouped by due date, with tasks delegated to Claude and ChatGPT marked «vía Claude» / «vía ChatGPT»">
+</picture>
+
+<sub><b>Tasks · Tareas</b> · people and agents on the same list</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/pipeline-oscuro.webp">
+  <img src=".github/readme/pipeline-claro.webp" alt="Sales pipeline board with deals by stage, open and weighted value">
+</picture>
+
+<sub><b>Pipeline</b> · deals by stage, with value and next step</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/finanzas-oscuro.webp">
+  <img src=".github/readme/finanzas-claro.webp" alt="Finance summary: collected, expenses, estimated profit and margin, with a daily collected chart">
+</picture>
+
+<sub><b>Finance · Finanzas</b> · what came in, what went out, what is owed</sub>
+
+</td>
+</tr>
+</table>
 
 > This repository does **not** contain the application code. It holds what your AI assistant needs to work with your StellaDock workspace: the MCP server listing, a Claude Code plugin and skills.
 > Este repositorio **no** contiene el código de la aplicación: solo la ficha del servidor MCP, un plugin de Claude Code y las skills.
