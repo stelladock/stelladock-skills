@@ -11,14 +11,16 @@
   <a href="#skills"><img alt="Claude Code: plugin" src="https://img.shields.io/badge/Claude_Code-plugin-FF8A5B?style=flat-square&labelColor=0F0F10"></a>
 </p>
 
-<p align="center"><b>Your AI does the work. You approve it.<br>Tu IA hace el trabajo. Tú lo apruebas.</b></p>
+<p align="center"><b>Your AI does the work. You approve it.</b></p>
+
+<p align="center"><b>English</b> · <a href="README.es.md">Español</a></p>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/demo-oscuro.gif">
   <img src=".github/readme/demo-claro.gif" width="900" alt="Animated demo with fictitious data: the user asks their AI what is pending today, StellaDock answers with the items waiting for review, then the AI moves the Cocina Doña Lupe deal to Negotiation and the pipeline board updates">
 </picture>
-<br><sub>Demo with fictitious data · Demo con datos ficticios</sub>
+<br><sub>Demo with fictitious data</sub>
 </p>
 
 <p align="center">
@@ -29,11 +31,9 @@
 
 **StellaDock** is the operations hub where your AI agents and your team live and work together: leads, deals, tasks, contracts with built-in e-signature and client onboarding, in one place. From first lead to signed contract, without chasing anyone: your AI prepares the work and you approve it.
 
-**StellaDock** es el centro de operaciones donde viven y trabajan juntos tus agentes de IA y tu equipo. De lead a contrato firmado sin perseguir a nadie: tu IA prepara el trabajo y tú lo apruebas.
+## See it
 
-## See it · Así se ve
-
-Screenshots from a demo workspace with fictitious data. · Capturas de un espacio de demostración con datos ficticios.
+Screenshots from a demo workspace with fictitious data.
 
 <table>
 <tr>
@@ -44,7 +44,7 @@ Screenshots from a demo workspace with fictitious data. · Capturas de un espaci
   <img src=".github/readme/dashboard-claro.webp" alt="Today screen: items prepared by Claude, ChatGPT and Gemini waiting for a person to review and sign, open pipeline and next 7 days">
 </picture>
 
-<sub><b>Today · Hoy</b> · what your agents prepared, waiting for your OK</sub>
+<sub><b>Today</b> · what your agents prepared, waiting for your OK</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -54,7 +54,7 @@ Screenshots from a demo workspace with fictitious data. · Capturas de un espaci
   <img src=".github/readme/tareas-claro.webp" alt="Task list grouped by due date, with tasks delegated to Claude and ChatGPT marked «vía Claude» / «vía ChatGPT»">
 </picture>
 
-<sub><b>Tasks · Tareas</b> · people and agents on the same list</sub>
+<sub><b>Tasks</b> · people and agents on the same list</sub>
 
 </td>
 </tr>
@@ -76,16 +76,15 @@ Screenshots from a demo workspace with fictitious data. · Capturas de un espaci
   <img src=".github/readme/finanzas-claro.webp" alt="Finance summary: collected, expenses, estimated profit and margin, with a daily collected chart">
 </picture>
 
-<sub><b>Finance · Finanzas</b> · what came in, what went out, what is owed</sub>
+<sub><b>Finance</b> · what came in, what went out, what is owed</sub>
 
 </td>
 </tr>
 </table>
 
 > This repository does **not** contain the application code. It holds what your AI assistant needs to work with your StellaDock workspace: the MCP server listing, a Claude Code plugin and skills.
-> Este repositorio **no** contiene el código de la aplicación: solo la ficha del servidor MCP, un plugin de Claude Code y las skills.
 
-## Connect · Conectar
+## Connect
 
 MCP server (remote, Streamable HTTP, OAuth 2.1 with dynamic client registration, no API keys):
 
@@ -102,32 +101,32 @@ https://app.stelladock.com/api/mcp/full
 | **ChatGPT** (Business/Enterprise/Edu, or Pro developer mode) | Settings → Connectors → Create → paste the URL above |
 | Other MCP clients | Add a remote server with the URL above |
 
-You need a StellaDock account: https://app.stelladock.com/registro (open beta, free, no card). Then ask, for example: *"What do I have pending today?"* · *«¿Qué tengo pendiente hoy?»*
+You need a StellaDock account: https://app.stelladock.com/registro (open beta, free, no card). Then ask, for example: *"What do I have pending today?"*
 
 ## Skills
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-skills-oscuro.webp">
-  <img src=".github/readme/hero-skills-claro.webp" alt="A skill run: the AI asks StellaDock '¿Qué tengo pendiente hoy?', calls list_tasks and answers with the items waiting for review">
+  <img src=".github/readme/hero-skills-claro.webp" alt="A skill run: the user asks their AI what is pending today; the AI calls list_tasks on StellaDock and answers with the items waiting for review">
 </picture>
 
-| Skill | EN | ES |
-|---|---|---|
-| [`cierre-de-mes`](skills/cierre-de-mes/SKILL.md) | Month close | Cierre de mes |
-| [`cobranza-por-cobrar`](skills/cobranza-por-cobrar/SKILL.md) | Collections: what is receivable | Cobranza: lo que está por cobrar |
-| [`flujo-de-caja-13-semanas`](skills/flujo-de-caja-13-semanas/SKILL.md) | 13-week cash flow | Flujo de caja a 13 semanas |
-| [`limpiar-gastos`](skills/limpiar-gastos/SKILL.md) | Clean up expenses | Limpiar gastos |
-| [`paquete-para-el-contador`](skills/paquete-para-el-contador/SKILL.md) | Package for the accountant | Paquete para el contador |
-| [`presupuesto-vs-real`](skills/presupuesto-vs-real/SKILL.md) | Budget vs. actual | Presupuesto vs. real |
-| [`rentabilidad-por-cliente`](skills/rentabilidad-por-cliente/SKILL.md) | Profitability by client | Rentabilidad por cliente |
-| [`salud-financiera-kpis`](skills/salud-financiera-kpis/SKILL.md) | Financial health: KPIs | Salud financiera: KPIs |
-| [`resumen-del-dia`](skills/resumen-del-dia/SKILL.md) | Day summary | Resumen del día |
-| [`retomar-lo-del-agente`](skills/retomar-lo-del-agente/SKILL.md) | Pick up what the agent did | Retomar lo del agente |
-| [`seguimiento-de-cliente`](skills/seguimiento-de-cliente/SKILL.md) | Client follow-up | Seguimiento de cliente |
+| Skill | What it does |
+|---|---|
+| [`cierre-de-mes`](skills/cierre-de-mes/SKILL.md) | Month close |
+| [`cobranza-por-cobrar`](skills/cobranza-por-cobrar/SKILL.md) | Collections: what is receivable |
+| [`flujo-de-caja-13-semanas`](skills/flujo-de-caja-13-semanas/SKILL.md) | 13-week cash flow |
+| [`limpiar-gastos`](skills/limpiar-gastos/SKILL.md) | Clean up expenses |
+| [`paquete-para-el-contador`](skills/paquete-para-el-contador/SKILL.md) | Package for the accountant |
+| [`presupuesto-vs-real`](skills/presupuesto-vs-real/SKILL.md) | Budget vs. actual |
+| [`rentabilidad-por-cliente`](skills/rentabilidad-por-cliente/SKILL.md) | Profitability by client |
+| [`salud-financiera-kpis`](skills/salud-financiera-kpis/SKILL.md) | Financial health: KPIs |
+| [`resumen-del-dia`](skills/resumen-del-dia/SKILL.md) | Day summary |
+| [`retomar-lo-del-agente`](skills/retomar-lo-del-agente/SKILL.md) | Pick up what the agent did |
+| [`seguimiento-de-cliente`](skills/seguimiento-de-cliente/SKILL.md) | Client follow-up |
 
 Each skill is a short launcher: it calls `get_skill` on the StellaDock MCP server and follows the current instructions, so you always run the latest version. Finance skills need the Finance module enabled in your workspace.
 
-Install the skills / Instalar las skills:
+Install the skills:
 
 ```bash
 npx skills add stelladock/stelladock-skills
@@ -140,7 +139,7 @@ Claude Code plugin (MCP connector + skills):
 /plugin install stelladock@stelladock
 ```
 
-## Security · Seguridad
+## Security
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/bandeja-oscuro.webp">
