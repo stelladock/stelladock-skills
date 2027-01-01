@@ -7,7 +7,7 @@
   <a href="LICENSE"><img alt="licencia: MIT" src="https://img.shields.io/badge/licencia-MIT-2A2A2E?style=flat-square&labelColor=0F0F10"></a>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=com.stelladock"><img alt="MCP Registry: com.stelladock/stelladock" src="https://img.shields.io/badge/MCP_Registry-com.stelladock%2Fstelladock-2A2A2E?style=flat-square&labelColor=0F0F10"></a>
   <img alt="acceso: OAuth 2.1 · sin claves de API" src="https://img.shields.io/badge/acceso-OAuth_2.1_%C2%B7_sin_claves_de_API-2A2A2E?style=flat-square&labelColor=0F0F10">
-  <a href="#skills"><img alt="skills: 11" src="https://img.shields.io/badge/skills-11-DCF43C?style=flat-square&labelColor=0F0F10"></a>
+  <a href="#skills"><img alt="skills: 28" src="https://img.shields.io/badge/skills-28-DCF43C?style=flat-square&labelColor=0F0F10"></a>
   <a href="#skills"><img alt="Claude Code: plugin" src="https://img.shields.io/badge/Claude_Code-plugin-FF8A5B?style=flat-square&labelColor=0F0F10"></a>
 </p>
 
@@ -109,19 +109,36 @@ Necesitas una cuenta de StellaDock: https://app.stelladock.com/registro (beta ab
   <img src=".github/readme/hero-skills-claro.webp" alt="Una skill en marcha: el usuario le pregunta a su IA qué tiene pendiente hoy; la IA llama a list_tasks en StellaDock y responde con lo que espera revisión">
 </picture>
 
-| Skill | Qué hace |
-|---|---|
-| [`cierre-de-mes`](skills/cierre-de-mes/SKILL.md) | Cierre de mes |
-| [`cobranza-por-cobrar`](skills/cobranza-por-cobrar/SKILL.md) | Cobranza: lo que está por cobrar |
-| [`flujo-de-caja-13-semanas`](skills/flujo-de-caja-13-semanas/SKILL.md) | Flujo de caja a 13 semanas |
-| [`limpiar-gastos`](skills/limpiar-gastos/SKILL.md) | Limpiar gastos |
-| [`paquete-para-el-contador`](skills/paquete-para-el-contador/SKILL.md) | Paquete para el contador |
-| [`presupuesto-vs-real`](skills/presupuesto-vs-real/SKILL.md) | Presupuesto vs. real |
-| [`rentabilidad-por-cliente`](skills/rentabilidad-por-cliente/SKILL.md) | Rentabilidad por cliente |
-| [`salud-financiera-kpis`](skills/salud-financiera-kpis/SKILL.md) | Salud financiera: KPIs |
-| [`resumen-del-dia`](skills/resumen-del-dia/SKILL.md) | Resumen del día |
-| [`retomar-lo-del-agente`](skills/retomar-lo-del-agente/SKILL.md) | Retomar lo del agente |
-| [`seguimiento-de-cliente`](skills/seguimiento-de-cliente/SKILL.md) | Seguimiento de cliente |
+| Área | Skill | Qué hace |
+|---|---|---|
+| Empresa | [`preparar-tu-empresa`](skills/preparar-tu-empresa/SKILL.md) | Preparar tu empresa en StellaDock |
+| Ventas | [`preparar-una-llamada`](skills/preparar-una-llamada/SKILL.md) | Preparar una llamada de venta |
+| Ventas | [`procesar-leads-nuevos`](skills/procesar-leads-nuevos/SKILL.md) | Procesar los leads nuevos |
+| Ventas | [`seguimiento-de-cliente`](skills/seguimiento-de-cliente/SKILL.md) | Seguimiento de cliente |
+| Clientes | [`arrancar-cliente-nuevo`](skills/arrancar-cliente-nuevo/SKILL.md) | Arrancar con un cliente nuevo |
+| Clientes | [`clientes-en-riesgo`](skills/clientes-en-riesgo/SKILL.md) | Clientes en riesgo |
+| Clientes | [`informe-mensual-de-cliente`](skills/informe-mensual-de-cliente/SKILL.md) | Informe mensual para el cliente |
+| Contratos | [`del-acuerdo-al-contrato`](skills/del-acuerdo-al-contrato/SKILL.md) | Del acuerdo al contrato |
+| Tareas | [`de-la-reunion-a-stelladock`](skills/de-la-reunion-a-stelladock/SKILL.md) | De la reunión a StellaDock |
+| Tareas | [`montar-un-proyecto`](skills/montar-un-proyecto/SKILL.md) | Montar un proyecto en tareas |
+| Tareas | [`plan-semanal-del-equipo`](skills/plan-semanal-del-equipo/SKILL.md) | Plan semanal del equipo |
+| Tareas | [`resumen-del-dia`](skills/resumen-del-dia/SKILL.md) | Resumen del día |
+| Tareas | [`retomar-lo-del-agente`](skills/retomar-lo-del-agente/SKILL.md) | Retomar lo del agente |
+| Contenido | [`centro-de-conocimiento`](skills/centro-de-conocimiento/SKILL.md) | Centro de conocimiento y fichas de servicio |
+| Contenido | [`contenido-a-aprobar-por-el-cliente`](skills/contenido-a-aprobar-por-el-cliente/SKILL.md) | Contenido a aprobar por el cliente |
+| Contenido | [`contenido-por-servicio`](skills/contenido-por-servicio/SKILL.md) | Contenido por servicio |
+| Contenido | [`imagen-y-video-con-tu-ia`](skills/imagen-y-video-con-tu-ia/SKILL.md) | Imagen y vídeo con tu IA |
+| Contenido | [`ordenar-contenido`](skills/ordenar-contenido/SKILL.md) | Ordenar contenido |
+| Finanzas | [`apuntar-gastos-y-recibos`](skills/apuntar-gastos-y-recibos/SKILL.md) | Apuntar gastos y recibos |
+| Finanzas | [`cierre-de-mes`](skills/cierre-de-mes/SKILL.md) | Cierre de mes |
+| Finanzas | [`cobranza-por-cobrar`](skills/cobranza-por-cobrar/SKILL.md) | Cobranza: lo que está por cobrar |
+| Finanzas | [`cobrar-a-un-cliente`](skills/cobrar-a-un-cliente/SKILL.md) | Cobrar a un cliente |
+| Finanzas | [`flujo-de-caja-13-semanas`](skills/flujo-de-caja-13-semanas/SKILL.md) | Flujo de caja a 13 semanas |
+| Finanzas | [`limpiar-gastos`](skills/limpiar-gastos/SKILL.md) | Limpiar gastos |
+| Finanzas | [`paquete-para-el-contador`](skills/paquete-para-el-contador/SKILL.md) | Paquete para el contador |
+| Finanzas | [`presupuesto-vs-real`](skills/presupuesto-vs-real/SKILL.md) | Presupuesto vs. real |
+| Finanzas | [`rentabilidad-por-cliente`](skills/rentabilidad-por-cliente/SKILL.md) | Rentabilidad por cliente |
+| Finanzas | [`salud-financiera-kpis`](skills/salud-financiera-kpis/SKILL.md) | Salud financiera: KPIs |
 
 Cada skill es un lanzador corto: llama a `get_skill` en el servidor MCP de StellaDock y sigue las instrucciones vigentes, así que siempre usas la última versión. Las skills de finanzas necesitan el módulo de Finanzas activado en tu espacio.
 
@@ -147,7 +164,7 @@ Plugin de Claude Code (conector MCP + skills):
 
 - Cada espacio está aislado en la base de datos y cada conexión tiene sus propios permisos (hay conexiones de solo lectura).
 - Todo lo que hace tu IA queda registrado con el nombre de la conexión. Los espacios nuevos empiezan en *modo propuesta*: la IA prepara y una persona aprueba.
-- Lo que sale de StellaDock (enviar un contrato a firmar, escribir a un cliente) siempre lo pulsa una persona.
+- Un contrato solo sale a firmar cuando una persona pulsa el botón. Antes de cualquier otra cosa que escriba a un cliente, las skills te enseñan qué se va a enviar y esperan tu sí.
 - ¿Has encontrado una vulnerabilidad? Mira [SECURITY.md](SECURITY.md).
 
 Web: https://stelladock.com · Soporte: support@stelladock.com

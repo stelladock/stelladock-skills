@@ -1,7 +1,7 @@
 {
   "name": "stelladock",
-  "description": "StellaDock MCP connector plus skills: day summary, client follow-up, pick up what the agent did, and finance routines (month close, collections, 13-week cash flow…).",
-  "version": "0.6.0",
+  "description": "StellaDock MCP connector plus skills for sales, new clients, contracts, tasks, content and finance: process new leads, prepare a call, start a client, weekly team plan, month close, collections…",
+  "version": "0.7.0",
   "author": {
     "name": "StellaDock",
     "url": "https://stelladock.com"

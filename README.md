@@ -7,7 +7,7 @@
   <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-2A2A2E?style=flat-square&labelColor=0F0F10"></a>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=com.stelladock"><img alt="MCP Registry: com.stelladock/stelladock" src="https://img.shields.io/badge/MCP_Registry-com.stelladock%2Fstelladock-2A2A2E?style=flat-square&labelColor=0F0F10"></a>
   <img alt="auth: OAuth 2.1 · no API keys" src="https://img.shields.io/badge/auth-OAuth_2.1_%C2%B7_no_API_keys-2A2A2E?style=flat-square&labelColor=0F0F10">
-  <a href="#skills"><img alt="skills: 11" src="https://img.shields.io/badge/skills-11-DCF43C?style=flat-square&labelColor=0F0F10"></a>
+  <a href="#skills"><img alt="skills: 28" src="https://img.shields.io/badge/skills-28-DCF43C?style=flat-square&labelColor=0F0F10"></a>
   <a href="#skills"><img alt="Claude Code: plugin" src="https://img.shields.io/badge/Claude_Code-plugin-FF8A5B?style=flat-square&labelColor=0F0F10"></a>
 </p>
 
@@ -110,19 +110,36 @@ You need a StellaDock account: https://app.stelladock.com/registro (open beta, f
   <img src=".github/readme/hero-skills-claro.webp" alt="A skill run: the user asks their AI what is pending today; the AI calls list_tasks on StellaDock and answers with the items waiting for review">
 </picture>
 
-| Skill | What it does |
-|---|---|
-| [`cierre-de-mes`](skills/cierre-de-mes/SKILL.md) | Month close |
-| [`cobranza-por-cobrar`](skills/cobranza-por-cobrar/SKILL.md) | Collections: what is receivable |
-| [`flujo-de-caja-13-semanas`](skills/flujo-de-caja-13-semanas/SKILL.md) | 13-week cash flow |
-| [`limpiar-gastos`](skills/limpiar-gastos/SKILL.md) | Clean up expenses |
-| [`paquete-para-el-contador`](skills/paquete-para-el-contador/SKILL.md) | Package for the accountant |
-| [`presupuesto-vs-real`](skills/presupuesto-vs-real/SKILL.md) | Budget vs. actual |
-| [`rentabilidad-por-cliente`](skills/rentabilidad-por-cliente/SKILL.md) | Profitability by client |
-| [`salud-financiera-kpis`](skills/salud-financiera-kpis/SKILL.md) | Financial health: KPIs |
-| [`resumen-del-dia`](skills/resumen-del-dia/SKILL.md) | Day summary |
-| [`retomar-lo-del-agente`](skills/retomar-lo-del-agente/SKILL.md) | Pick up what the agent did |
-| [`seguimiento-de-cliente`](skills/seguimiento-de-cliente/SKILL.md) | Client follow-up |
+| Area | Skill | What it does |
+|---|---|---|
+| Company | [`preparar-tu-empresa`](skills/preparar-tu-empresa/SKILL.md) | Get your company ready in StellaDock |
+| Sales | [`preparar-una-llamada`](skills/preparar-una-llamada/SKILL.md) | Prepare a sales call |
+| Sales | [`procesar-leads-nuevos`](skills/procesar-leads-nuevos/SKILL.md) | Process new leads |
+| Sales | [`seguimiento-de-cliente`](skills/seguimiento-de-cliente/SKILL.md) | Client follow-up |
+| Clients | [`arrancar-cliente-nuevo`](skills/arrancar-cliente-nuevo/SKILL.md) | Start with a new client |
+| Clients | [`clientes-en-riesgo`](skills/clientes-en-riesgo/SKILL.md) | Clients at risk |
+| Clients | [`informe-mensual-de-cliente`](skills/informe-mensual-de-cliente/SKILL.md) | Monthly client report |
+| Contracts | [`del-acuerdo-al-contrato`](skills/del-acuerdo-al-contrato/SKILL.md) | From agreement to contract |
+| Tasks | [`de-la-reunion-a-stelladock`](skills/de-la-reunion-a-stelladock/SKILL.md) | From the meeting to StellaDock |
+| Tasks | [`montar-un-proyecto`](skills/montar-un-proyecto/SKILL.md) | Set up a project in tasks |
+| Tasks | [`plan-semanal-del-equipo`](skills/plan-semanal-del-equipo/SKILL.md) | Weekly team plan |
+| Tasks | [`resumen-del-dia`](skills/resumen-del-dia/SKILL.md) | Day summary |
+| Tasks | [`retomar-lo-del-agente`](skills/retomar-lo-del-agente/SKILL.md) | Pick up what the agent did |
+| Content | [`centro-de-conocimiento`](skills/centro-de-conocimiento/SKILL.md) | Knowledge base and service cards |
+| Content | [`contenido-a-aprobar-por-el-cliente`](skills/contenido-a-aprobar-por-el-cliente/SKILL.md) | Content for the client to approve |
+| Content | [`contenido-por-servicio`](skills/contenido-por-servicio/SKILL.md) | Content per service |
+| Content | [`imagen-y-video-con-tu-ia`](skills/imagen-y-video-con-tu-ia/SKILL.md) | Image and video with your AI |
+| Content | [`ordenar-contenido`](skills/ordenar-contenido/SKILL.md) | Tidy up content |
+| Finance | [`apuntar-gastos-y-recibos`](skills/apuntar-gastos-y-recibos/SKILL.md) | Record expenses and receipts |
+| Finance | [`cierre-de-mes`](skills/cierre-de-mes/SKILL.md) | Month close |
+| Finance | [`cobranza-por-cobrar`](skills/cobranza-por-cobrar/SKILL.md) | Collections: what is receivable |
+| Finance | [`cobrar-a-un-cliente`](skills/cobrar-a-un-cliente/SKILL.md) | Charge a client |
+| Finance | [`flujo-de-caja-13-semanas`](skills/flujo-de-caja-13-semanas/SKILL.md) | 13-week cash flow |
+| Finance | [`limpiar-gastos`](skills/limpiar-gastos/SKILL.md) | Clean up expenses |
+| Finance | [`paquete-para-el-contador`](skills/paquete-para-el-contador/SKILL.md) | Package for the accountant |
+| Finance | [`presupuesto-vs-real`](skills/presupuesto-vs-real/SKILL.md) | Budget vs. actual |
+| Finance | [`rentabilidad-por-cliente`](skills/rentabilidad-por-cliente/SKILL.md) | Profitability by client |
+| Finance | [`salud-financiera-kpis`](skills/salud-financiera-kpis/SKILL.md) | Financial health: KPIs |
 
 Each skill is a short launcher: it calls `get_skill` on the StellaDock MCP server and follows the current instructions, so you always run the latest version. Finance skills need the Finance module enabled in your workspace.
 
@@ -148,7 +165,7 @@ Claude Code plugin (MCP connector + skills):
 
 - Every workspace is isolated at the database level and every connection has its own permissions (read-only connections available).
 - Everything your AI does is logged with the connection's name. New workspaces start in *proposal mode*: the AI prepares and a person approves.
-- Anything that leaves StellaDock (sending a contract to sign, emailing a client) is always pressed by a person.
+- A contract only goes out for signature when a person presses the button. Before anything else that emails a client, the skills show you what will be sent and wait for your yes.
 - Found a vulnerability? See [SECURITY.md](SECURITY.md).
 
 Website: https://stelladock.com · Support: support@stelladock.com
